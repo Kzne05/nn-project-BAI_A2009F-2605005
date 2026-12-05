@@ -1,0 +1,33 @@
+{
+  "experiment": "experiment2",
+  "description": "Experiment 2: smaller network, hidden layers (128, 32)",
+  "hidden_sizes": "[128, 32]",
+  "activation": "relu",
+  "dropout": 0.5,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "early_stopping_patience": null,
+  "parameters": 644289,
+  "epochs_run": 20,
+  "saved_epoch": 20,
+  "best_val_loss_epoch": 6,
+  "final_train_loss": 0.0019038503102401158,
+  "final_train_accuracy": 0.9997236042012161,
+  "val_loss": 0.10527666562368751,
+  "val_accuracy": 0.9819354838709677,
+  "val_precision": 0.9666666666666667,
+  "val_recall": 0.8877551020408163,
+  "val_f1": 0.925531914893617,
+  "val_confusion_matrix": [
+    [
+      674,
+      3
+    ],
+    [
+      11,
+      87
+    ]
+  ]
+}

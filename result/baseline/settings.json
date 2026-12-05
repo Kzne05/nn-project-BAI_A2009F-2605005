@@ -1,0 +1,26 @@
+{
+  "description": "Baseline: 2 hidden layers (512, 128), ReLU, dropout 0.5, Adam lr 0.001",
+  "hidden_sizes": [
+    512,
+    128
+  ],
+  "activation": "relu",
+  "dropout": 0.5,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "epochs": 20,
+  "early_stopping_patience": null,
+  "name": "baseline",
+  "input_size": 5000,
+  "seed": 42,
+  "tfidf": {
+    "lowercase": true,
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+# Training environment
+# Build: docker build -f Dockerfile.train -t nn-train .
+# Run:   docker run --rm -v ./data:/app/data -v ./models:/app/models -v ./result:/app/result nn-train
+FROM python:3.11-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONHASHSEED=42 \
+    MPLBACKEND=Agg
+
+COPY requirements-train.txt .
+RUN pip install --no-cache-dir -r requirements-train.txt
+
+# Only the training code is copied. Data preparation and exploration run
+# locally BEFORE this container (python src/prepare_data.py, src/explore.py).
+# data/, models/ and result/ are mounted as volumes.
+COPY src/config.py src/model.py src/utils.py src/train.py src/
+
+# Train baseline + experiments on data/processed/train.csv and val.csv,
+# save models -> models/, curves and logs -> result/,
+# pick the best one on the validation set
+CMD ["python", "src/train.py"]

@@ -1,0 +1,26 @@
+{
+  "description": "Experiment 2: smaller network, hidden layers (128, 32)",
+  "hidden_sizes": [
+    128,
+    32
+  ],
+  "activation": "relu",
+  "dropout": 0.5,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "epochs": 20,
+  "early_stopping_patience": null,
+  "name": "experiment2",
+  "input_size": 5000,
+  "seed": 42,
+  "tfidf": {
+    "lowercase": true,
+    "max_features": 5000,
+    "ngram_range": [
+      1,
+      2
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Testing environment: a separate, smaller image used only for inference.
+# Build: docker build -f Dockerfile.test -t nn-test .
+# Test:  docker run --rm -v ./data:/app/data -v ./models:/app/models -v ./result:/app/result nn-test
+# New sample:
+#        docker run --rm -v ./models:/app/models nn-test python src/predict.py "your SMS text"
+FROM python:3.11-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONHASHSEED=42 \
+    MPLBACKEND=Agg
+
+COPY requirements-test.txt .
+RUN pip install --no-cache-dir -r requirements-test.txt
+
+# Only the files needed for inference (no training or exploration code)
+COPY src/config.py src/model.py src/utils.py src/test.py src/predict.py src/
+
+# Evaluate the best model once on the test set, print the metrics and
+# save them to result/test/
+CMD ["python", "src/test.py"]

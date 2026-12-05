@@ -1,0 +1,33 @@
+{
+  "experiment": "baseline",
+  "description": "Baseline: 2 hidden layers (512, 128), ReLU, dropout 0.5, Adam lr 0.001",
+  "hidden_sizes": "[512, 128]",
+  "activation": "relu",
+  "dropout": 0.5,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "early_stopping_patience": null,
+  "parameters": 2626305,
+  "epochs_run": 20,
+  "saved_epoch": 20,
+  "best_val_loss_epoch": 3,
+  "final_train_loss": 0.001047331618166731,
+  "final_train_accuracy": 0.9997236042012161,
+  "val_loss": 0.12097848951830172,
+  "val_accuracy": 0.9780645161290322,
+  "val_precision": 0.9354838709677419,
+  "val_recall": 0.8877551020408163,
+  "val_f1": 0.9109947643979057,
+  "val_confusion_matrix": [
+    [
+      671,
+      6
+    ],
+    [
+      11,
+      87
+    ]
+  ]
+}

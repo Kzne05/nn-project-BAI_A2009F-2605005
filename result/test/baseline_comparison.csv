@@ -1,0 +1,5 @@
+metric,majority_class_baseline,experiment2,target
+accuracy,0.8737113402061856,0.9896907216494846,0.95
+precision,0.0,0.96875,
+recall,0.0,0.9489795918367347,
+f1,0.0,0.9587628865979382,0.9

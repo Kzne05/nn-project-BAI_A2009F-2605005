@@ -1,0 +1,10 @@
+# Training container (Dockerfile.train). Versions are pinned for reproducibility.
+# CPU-only PyTorch wheels (much smaller than the default CUDA build).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1          # network, training loop
+numpy==1.26.4         # arrays
+pandas==2.2.3         # read train/val CSV, save history and experiment log
+scikit-learn==1.5.2   # TF-IDF vectorizer, metrics
+scipy==1.14.1         # sparse TF-IDF matrices (installed by scikit-learn; pinned for reproducibility)
+joblib==1.4.2         # save the TF-IDF vectorizer
+matplotlib==3.9.2     # loss / accuracy curves

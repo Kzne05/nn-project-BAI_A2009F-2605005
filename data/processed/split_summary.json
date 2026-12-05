@@ -1,0 +1,25 @@
+{
+  "cleaning": {
+    "raw_rows": 5572,
+    "missing_removed": 0,
+    "duplicates_removed": 403,
+    "clean_rows": 5169
+  },
+  "splits": {
+    "train": {
+      "total": 3618,
+      "ham": 3161,
+      "spam": 457
+    },
+    "val": {
+      "total": 775,
+      "ham": 677,
+      "spam": 98
+    },
+    "test": {
+      "total": 776,
+      "ham": 678,
+      "spam": 98
+    }
+  }
+}

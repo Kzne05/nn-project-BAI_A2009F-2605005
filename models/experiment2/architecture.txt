@@ -1,0 +1,14 @@
+experiment2: Experiment 2: smaller network, hidden layers (128, 32)
+Input size: 5000 TF-IDF features
+
+#   Layer     Details           Parameters
+------------------------------------------
+0   Linear    5000 -> 128          640,128
+1   ReLU                                 0
+2   Dropout   p = 0.5                    0
+3   Linear    128 -> 32              4,128
+4   ReLU                                 0
+5   Dropout   p = 0.5                    0
+6   Linear    32 -> 1                   33
+------------------------------------------
+Total trainable parameters         644,289

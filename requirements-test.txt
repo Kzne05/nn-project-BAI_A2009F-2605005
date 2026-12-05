@@ -1,0 +1,11 @@
+# Testing container (Dockerfile.test): load the model, evaluate on the test set,
+# predict new messages. Versions must match requirements-train.txt so the saved
+# model and TF-IDF vectorizer load and give identical results.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1          # run the network
+numpy==1.26.4         # arrays
+pandas==2.2.3         # read test CSV, save wrong predictions
+scikit-learn==1.5.2   # TF-IDF vectorizer, metrics, confusion matrix
+scipy==1.14.1         # sparse TF-IDF matrices (installed by scikit-learn; pinned for reproducibility)
+joblib==1.4.2         # load the TF-IDF vectorizer
+matplotlib==3.9.2     # confusion matrix image

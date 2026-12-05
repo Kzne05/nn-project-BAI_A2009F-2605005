@@ -1,0 +1,33 @@
+{
+  "experiment": "experiment1",
+  "description": "Experiment 1: baseline + early stopping (patience 3 on validation loss)",
+  "hidden_sizes": "[512, 128]",
+  "activation": "relu",
+  "dropout": 0.5,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "early_stopping_patience": 3,
+  "parameters": 2626305,
+  "epochs_run": 6,
+  "saved_epoch": 3,
+  "best_val_loss_epoch": 3,
+  "final_train_loss": 0.003540969115695525,
+  "final_train_accuracy": 0.9991708126036484,
+  "val_loss": 0.07768595101552145,
+  "val_accuracy": 0.9780645161290322,
+  "val_precision": 0.9175257731958762,
+  "val_recall": 0.9081632653061225,
+  "val_f1": 0.9128205128205128,
+  "val_confusion_matrix": [
+    [
+      669,
+      8
+    ],
+    [
+      9,
+      89
+    ]
+  ]
+}
