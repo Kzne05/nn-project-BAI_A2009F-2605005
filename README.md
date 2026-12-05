@@ -139,6 +139,13 @@ wrong predictions with the original message, actual label, predicted label and s
 
 ## 7. How to run
 
+### Clone the project from GitHub
+
+Clone the complete repository with:
+
+powershell
+git clone https://github.com/Kzne05/nn-project-BAI_A2009F-2605005.git
+
 **Prerequisite:** install Docker Desktop from https://www.docker.com/products/docker-desktop/
 and start it before running the Docker steps. Run every command from the `nn-project_BAI_A2009F-2605005/` folder.
 
