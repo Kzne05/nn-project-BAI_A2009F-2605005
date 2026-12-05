@@ -140,7 +140,7 @@ wrong predictions with the original message, actual label, predicted label and s
 ## 7. How to run
 
 **Prerequisite:** install Docker Desktop from https://www.docker.com/products/docker-desktop/
-and start it before running the Docker steps. Run every command from the `SourceCode-V2/` folder.
+and start it before running the Docker steps. Run every command from the `nn-project_BAI_A2009F-2605005/` folder.
 
 ### Step 1 - Prepare and explore the data (optional, local Python)
 
