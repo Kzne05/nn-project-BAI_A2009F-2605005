@@ -1,9 +1,9 @@
 {
   "best_experiment": "experiment2",
   "selected_by": "highest val_f1 on the validation set, ties broken by lower val_loss",
-  "val_accuracy": 0.9819354838709677,
-  "val_precision": 0.9666666666666667,
+  "val_accuracy": 0.983225806451613,
+  "val_precision": 0.9775280898876404,
   "val_recall": 0.8877551020408163,
-  "val_f1": 0.925531914893617,
-  "val_loss": 0.10527666562368751
+  "val_f1": 0.93048128342246,
+  "val_loss": 0.07259190119187077
 }

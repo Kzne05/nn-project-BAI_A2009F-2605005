@@ -1,5 +1,5 @@
 {
-  "description": "Experiment 2: smaller network, hidden layers (128, 32)",
+  "description": "Experiment 2: smaller network, hidden layers (128, 32) + early stopping (patience 3 on validation loss)",
   "hidden_sizes": [
     128,
     32
@@ -11,7 +11,7 @@
   "weight_decay": 0.0,
   "batch_size": 64,
   "epochs": 20,
-  "early_stopping_patience": null,
+  "early_stopping_patience": 3,
   "name": "experiment2",
   "input_size": 5000,
   "seed": 42,

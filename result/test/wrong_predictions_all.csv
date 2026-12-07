@@ -1,9 +1,9 @@
 test_row,message,actual_label,predicted_label,spam_probability,error_type,message_length,top_tfidf_terms,confidence_in_wrong_answer
-134,"Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50",spam,ham,0.0,false negative (spam missed),106,"oh my, ntwk, glad, your number, std",1.0
-719,Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r,spam,ham,0.0,false negative (spam missed),134,"need, we need, birds, ta, asap",1.0
-2,Money i have won wining number 946 wot do i do next,spam,ham,0.0028,false negative (spam missed),51,"do, wot, have won, money, next",0.9972
-538,ringtoneking 84484,spam,ham,0.0056,false negative (spam missed),18,(no known words),0.9944
-555,Dont you have message offer,ham,spam,0.9749,false positive (ham flagged),27,"offer, message, you have, dont, have",0.9749
-575,Your daily text from me – a favour this time,ham,spam,0.8682,false positive (ham flagged),44,"daily, this time, text, time, from",0.8682
-90,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner,spam,ham,0.2049,false negative (spam missed),141,"king, super, winner, walk, top",0.7951
-498,Cps is causing the outages to conserve energy.,ham,spam,0.7032,false positive (ham flagged),46,"energy, is, the, to",0.7032
+719,Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r,spam,ham,0.0008,false negative (spam missed),134,"need, we need, birds, ta, asap",0.9992
+134,"Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50",spam,ham,0.0029,false negative (spam missed),106,"oh my, ntwk, glad, your number, std",0.9971
+538,ringtoneking 84484,spam,ham,0.0426,false negative (spam missed),18,(no known words),0.9574
+2,Money i have won wining number 946 wot do i do next,spam,ham,0.045,false negative (spam missed),51,"do, wot, have won, money, next",0.955
+555,Dont you have message offer,ham,spam,0.8958,false positive (ham flagged),27,"offer, message, you have, dont, have",0.8958
+90,Burger King - Wanna play footy at a top stadium? Get 2 Burger King before 1st Sept and go Large or Super with Coca-Cola and walk out a winner,spam,ham,0.2196,false negative (spam missed),141,"king, super, winner, walk, top",0.7804
+575,Your daily text from me – a favour this time,ham,spam,0.7268,false positive (ham flagged),44,"daily, this time, text, time, from",0.7268
+498,Cps is causing the outages to conserve energy.,ham,spam,0.5864,false positive (ham flagged),46,"energy, is, the, to",0.5864

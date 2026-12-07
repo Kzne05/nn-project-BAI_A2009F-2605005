@@ -1,4 +1,4 @@
-experiment2: Experiment 2: smaller network, hidden layers (128, 32)
+experiment2: Experiment 2: smaller network, hidden layers (128, 32) + early stopping (patience 3 on validation loss)
 Input size: 5000 TF-IDF features
 
 #   Layer     Details           Parameters

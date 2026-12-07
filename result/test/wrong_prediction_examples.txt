@@ -1,42 +1,42 @@
 5 most confident wrong predictions of experiment2 on the test set (8 wrong of 776)
 
 Example 1
-  Message:         Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50
-  Actual label:    spam
-  Predicted label: ham
-  P(spam):         0.0000
-  Error type:      false negative (spam missed)
-  Top TF-IDF terms: oh my, ntwk, glad, your number, std
-
-Example 2
   Message:         Hello. We need some posh birds and chaps to user trial prods for champneys. Can i put you down? I need your address and dob asap. Ta r
   Actual label:    spam
   Predicted label: ham
-  P(spam):         0.0000
+  P(spam):         0.0008
   Error type:      false negative (spam missed)
   Top TF-IDF terms: need, we need, birds, ta, asap
 
-Example 3
-  Message:         Money i have won wining number 946 wot do i do next
+Example 2
+  Message:         Oh my god! I've found your number again! I'm so glad, text me back xafter this msgs cst std ntwk chg £1.50
   Actual label:    spam
   Predicted label: ham
-  P(spam):         0.0028
+  P(spam):         0.0029
   Error type:      false negative (spam missed)
-  Top TF-IDF terms: do, wot, have won, money, next
+  Top TF-IDF terms: oh my, ntwk, glad, your number, std
 
-Example 4
+Example 3
   Message:         ringtoneking 84484
   Actual label:    spam
   Predicted label: ham
-  P(spam):         0.0056
+  P(spam):         0.0426
   Error type:      false negative (spam missed)
   Top TF-IDF terms: (no known words)
+
+Example 4
+  Message:         Money i have won wining number 946 wot do i do next
+  Actual label:    spam
+  Predicted label: ham
+  P(spam):         0.0450
+  Error type:      false negative (spam missed)
+  Top TF-IDF terms: do, wot, have won, money, next
 
 Example 5
   Message:         Dont you have message offer
   Actual label:    ham
   Predicted label: spam
-  P(spam):         0.9749
+  P(spam):         0.8958
   Error type:      false positive (ham flagged)
   Top TF-IDF terms: offer, message, you have, dont, have
 

@@ -103,8 +103,9 @@ EXPERIMENTS = {
     # neurons may generalise better.
     "experiment2": {
         **BASELINE,
-        "description": "Experiment 2: smaller network, hidden layers (128, 32)",
+        "description": "Experiment 2: smaller network, hidden layers (128, 32) + early stopping (patience 3 on validation loss)", 
         "hidden_sizes": [128, 32],
+        "early_stopping_patience": 3,
     },
 }
 
